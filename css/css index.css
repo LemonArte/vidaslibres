@@ -1,0 +1,153 @@
+
+body {
+    margin-top: 80px;
+    font-family: 'Montserrat', sans-serif;
+}
+p, li{
+    line-height: 1.5em;
+}
+header {
+    background: #d7c7db;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+h1{
+    font-size: 40px;
+    font-weight: bold; 
+    color: #6b4c84;
+}
+.curvi{
+    font-family:'Dancing Script';
+    font-style: normal;  
+    color:#6b4c84;
+}
+.curvi-ita{
+    font-family:'Dancing Script';
+    font-style: italic;  
+    color:#6b4c84;
+}
+
+h2, h3{
+    color:#6b4c84; 
+    size: 30px;
+    text-decoration:underline ;
+
+}
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #000;
+}
+.circulo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.circulo img {
+    width: 70%;
+    object-fit:cover;
+    padding: 8.5px;
+}
+
+.destacado {
+    background: #7c5c9a;
+    padding: 10px 10px;
+    color: #fff;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+div{
+    margin-right: 20px;
+}
+
+.noticias {
+    margin-bottom: 60px;
+    display: flex;         
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 40px; 
+}
+a{
+    color:#5a40a1; 
+    font-weight:700;
+    text-decoration: none;
+}
+section {
+    padding: 0px 50px;
+}
+section.second{
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+}
+footer {
+    padding: 20px;
+    display: flex;
+    justify-content: end;
+}
+.boton-footer {
+    background: #7c5c9a;
+    padding: 12px 25px;
+    color: #fff;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.botones {
+    margin: 20px;
+    display: flex;
+    justify-content: center;    
+}
+button.green {
+    background: #c8d9b7;
+    padding: 15px 25px;
+    border: none;
+    margin: 10px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.pink {
+    background: #eab4d3;
+    width: 300px;
+    padding: 15px;
+    border: none;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.left {
+    width: 52%;
+    margin-right: 5%;
+}
+.right {
+    width: 42%;
+    background: #d7c7db;
+    display: inline-block;    
+    padding: 16px;
+    border-radius: 16px;
+    justify-content: space-between;
+}
+.right2 {
+    float: right;
+    margin-right: 15px;
+    margin-left: 15px;
+    width: 300px;
+}
+.right img {
+  width: 100%;          
+  height: auto;           
+  display: block;        
+  border-radius: 12px;
+}
+
